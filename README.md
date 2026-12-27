@@ -29,6 +29,11 @@ I build fraud-detection models, data-validation pipelines and vision-language ex
 - **Deep learning:** PyTorch, Transformers, OpenCV
 - **Cloud and data:** Azure, Databricks, Apache Spark, Power BI, Oracle Database, MongoDB
 
+## Achievements
+
+- Top quartile in the Zelestra X AWS ML Ascend Challenge, 2nd Edition (solar panel efficiency prediction)
+- 9.40 CGPA in B.Tech Computer Engineering
+
 ## Certifications
 
 - Databricks Fundamentals Accreditation (Oct 2026)
